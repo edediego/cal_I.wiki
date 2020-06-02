@@ -1,1 +1,1 @@
-pagina 1
+El archivo admin contiene todo el movimiento entro los diferentes menús.
