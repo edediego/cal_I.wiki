@@ -1,2 +1,3 @@
-[Pag 1](https://github.com/edediego/cal_I/wiki/pagina-1)
-* Segunda página
+[Admin](https://github.com/edediego/cal_I/wiki/pagina-1)
+[Solicitud](https://github.com/edediego/cal_I/wiki/pagina-1)
+[Admin](https://github.com/edediego/cal_I/wiki/pagina-1)
